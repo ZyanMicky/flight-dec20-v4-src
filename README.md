@@ -1,6 +1,8 @@
 # Aurora Post Odyssey — 20 Routes, 10 Planes, 5 Modes: Storm Boss, Aurora Rings, Cargo & Rescue
 
-[![make.fun](https://img.shields.io/badge/make.fun-flight--dec20--v4--src-ef476f)](https://make.fun/c/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/ZyanMicky/flight-dec20-v4-src/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/ZyanMicky/flight-dec20-v4-src/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 A complete seaplane flight game for the make.fun flight bounty. Fly the mail
 around an archipelago in chase view under four skies — turquoise day, ember
